@@ -20,7 +20,7 @@ test('package manifest is installable as a DSH bundle', () => {
   assert.ok(pkg.files.includes('cordis.patch.yml'))
   assert.match(pkg.engines.dsh, />=/)
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml')
-  assert.ok(pkg.repository.url.includes('dsh-popup-cards'))
+  assert.ok(pkg.repository.url.includes('katazhishen/dsh-pop-up-window'))
 })
 
 test('bundle patch loads the plugin by name', () => {

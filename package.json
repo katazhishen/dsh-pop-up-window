@@ -43,16 +43,17 @@
   ],
   "author": "Leo <1958923515@qq.com> (https://github.com/Leo1958923515)",
   "contributors": [
-    "yiumanlenong <https://github.com/yiumanlenong> (original author)"
+    "yiumanlenong <https://github.com/yiumanlenong> (original author)",
+    "katazhishen <https://github.com/katazhishen> (Linux/Ubuntu support, visual effects and per-kind sounds)"
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Leo1958923515/dsh-popup-cards.git"
+    "url": "git+https://github.com/katazhishen/dsh-pop-up-window.git"
   },
-  "homepage": "https://github.com/Leo1958923515/dsh-popup-cards#readme",
+  "homepage": "https://github.com/katazhishen/dsh-pop-up-window#readme",
   "bugs": {
-    "url": "https://github.com/Leo1958923515/dsh-popup-cards/issues"
+    "url": "https://github.com/katazhishen/dsh-pop-up-window/issues"
   },
   "publishConfig": {
     "access": "public"

@@ -34,13 +34,13 @@ DSH 本来就会在自己的窗口里提示审批和提问——但那时你正�
 **桌面端（推荐）**：设置 → 插件 → 安装，粘贴仓库地址：
 
 ```
-https://github.com/Leo1958923515/dsh-popup-cards
+https://github.com/katazhishen/dsh-pop-up-window
 ```
 
 **命令行**（desktop profile 由桌面端管理）：
 
 ```sh
-dsh plugin --profile desktop add https://github.com/Leo1958923515/dsh-popup-cards
+dsh plugin --profile desktop add https://github.com/katazhishen/dsh-pop-up-window
 ```
 
 **本地目录**：
@@ -51,7 +51,7 @@ dsh plugin --profile desktop add link:D:\path\to\dsh-popup-cards
 
 装完即生效：DSH 会热加载 profile 的 patch 文件，不用重启。
 
-> 命名说明：仓库与插件包名都是 `dsh-popup-cards`，包名与 `cordis.patch.yml` 里的 `name:` 一致。按上面的地址安装即可；本地目录叫什么不影响加载。
+> 命名说明：插件包名仍是 `dsh-popup-cards`，与 `cordis.patch.yml` 里的 `name:` 一致；本分支的仓库是 `dsh-pop-up-window`。按上面的地址安装即可；本地目录叫什么不影响加载。
 
 > 支持 Windows 与 Linux（X11）。macOS 上插件会正常加载但跳过弹窗（DSH 日志里有一条警告）。Wayland 下卡片仍会显示，但前台检测/窗口激活会降级（不静音、点击不切回）。
 
@@ -147,7 +147,7 @@ npm run pack:check
 
 测试不需要 Windows：断言生成的 PowerShell/Python 脚本包含应有的门禁与处理器，并校验 locale/manifest；Linux 上有 `DISPLAY` 时会用真实渲染器弹一张短时卡片。真正渲染卡片需要 Windows + PowerShell，或 Linux + GTK 3。
 
-问题反馈：<https://github.com/Leo1958923515/dsh-popup-cards/issues>。
+问题反馈：<https://github.com/katazhishen/dsh-pop-up-window/issues>。
 
 ## 署名
 

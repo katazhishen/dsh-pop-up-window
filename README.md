@@ -35,13 +35,13 @@ Requirements: Windows 10/11 with PowerShell 5.1, or Linux/Ubuntu with an X11 ses
 **Desktop app (recommended).** Settings → Plugins → Install, and paste the repository URL:
 
 ```
-https://github.com/Leo1958923515/dsh-popup-cards
+https://github.com/katazhishen/dsh-pop-up-window
 ```
 
 **Command line.** From the profile directory (the desktop profile is managed by the app):
 
 ```sh
-dsh plugin --profile desktop add https://github.com/Leo1958923515/dsh-popup-cards
+dsh plugin --profile desktop add https://github.com/katazhishen/dsh-pop-up-window
 ```
 
 **Local checkout.**
@@ -52,7 +52,7 @@ dsh plugin --profile desktop add link:D:\path\to\dsh-popup-cards
 
 The plugin loads immediately after installation — DSH hot-reloads profile patch files, so no restart is needed.
 
-> Naming: the repository and the plugin package are both `dsh-popup-cards`, and the package name matches `name:` in `cordis.patch.yml`. Install from the URL above; the directory name of a local checkout does not matter.
+> Naming: the plugin package is `dsh-popup-cards` and the package name matches `name:` in `cordis.patch.yml`. This fork lives in the `dsh-pop-up-window` repository; install from the URL above — a local checkout directory name does not matter.
 
 > Windows and Linux (X11) are supported. On macOS the plugin loads but skips popups (a warning is written to the DSH log). On Wayland the card still shows, but foreground detection/activation degrades gracefully (no skip, no click-to-focus).
 
@@ -148,7 +148,7 @@ npm run pack:check
 
 The test suite runs without Windows: it asserts the generated PowerShell/Python scripts contain the expected gates and handlers, checks locale/manifest metadata, and (when `DISPLAY` is set on Linux) shows a short-lived card through the real renderer. Rendering a card needs Windows + PowerShell or Linux + GTK 3.
 
-Report bugs: <https://github.com/Leo1958923515/dsh-popup-cards/issues>.
+Report bugs: <https://github.com/katazhishen/dsh-pop-up-window/issues>.
 
 ## Attribution
 
