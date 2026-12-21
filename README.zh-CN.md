@@ -1,5 +1,7 @@
 # dsh-popup-cards
 
+> 作为第二作者，我只优化了在 Linux 系统上的适配，并优化了展示效果。
+
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![platform: Windows / Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-0078D4.svg)](#环境要求)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-%E2%89%A50.2.1--rc.2-4D6BFE.svg)](https://github.com/topics/dsh-plugin)
